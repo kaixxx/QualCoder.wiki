@@ -1,3 +1,27 @@
+
+1. Main item 1
+
+    1.1. Sub item 1.1
+
+    1.2. Sub item 1.2
+
+    1.2.1. Sub sub item 1.2.1
+
+    1.2.2. Sub sub item 1.2.2
+
+2. Main item 2
+
+    2.1. Sub item 2.1
+
+    2.2. Sub item 2.2
+
+
+1. item 1
+
+2. item 2
+
+   2.1 item 2 1
+
 # Contents
 ## 1 [Introduction](https://github.com/ccbogel/QualCoder/wiki)
 ## 2 Setup
@@ -34,3 +58,4 @@
 ### 7.2 QualCoder videos, reviews, tutorials
 ### 7.3 QualCoder Development
 ### 7.4 AI-related project data
+
