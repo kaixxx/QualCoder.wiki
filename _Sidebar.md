@@ -10,9 +10,9 @@
     * Files
 	* Cases
     * Attributes 
-## Coding
-* Coding Text 
-* Coding text on PDFs 
+## 4 Coding
+### 4.1 Coding Text 
+### 4.2 Coding text on PDFs 
 * AI Assisted Coding (already written) 
 * Coding Images 
 * Coding audio and video 
